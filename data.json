@@ -1,5 +1,5 @@
 {
- "updated": 1796565741,
+ "updated": 1796567871,
  "chars": [
   {
    "name": "Abra",
@@ -9,12 +9,12 @@
     {
      "prof": "Alchemie",
      "label": "Arkanitbarren / Legionitbarren",
-     "readyAt": 1796585214
+     "readyAt": 1796585210
     },
     {
      "prof": "Schneiderei",
      "label": "Mondstoff",
-     "readyAt": 1796594169
+     "readyAt": 1796594165
     }
    ]
   },
@@ -26,12 +26,12 @@
     {
      "prof": "Alchemie",
      "label": "Arkanitbarren / Legionitbarren",
-     "readyAt": 1796584869
+     "readyAt": 1796584866
     },
     {
      "prof": "Lederverarbeitung",
      "label": "Raffiniertes Tiefsteinsalz",
-     "readyAt": 1796759526
+     "readyAt": 1796759524
     }
    ]
   }
