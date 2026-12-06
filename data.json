@@ -1,5 +1,5 @@
 {
- "updated": 1796595526,
+ "updated": 1796595830,
  "chars": [
   {
    "name": "Abra",
@@ -9,12 +9,12 @@
     {
      "prof": "Alchemie",
      "label": "Arkanitbarren / Legionitbarren",
-     "readyAt": 1796585210
+     "readyAt": 1796755805
     },
     {
      "prof": "Schneiderei",
      "label": "Mondstoff",
-     "readyAt": 1796594169
+     "readyAt": 1796937702
     }
    ]
   },
