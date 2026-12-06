@@ -1,1 +1,39 @@
-{"updated":0,"chars":[]}
+{
+ "updated": 1796563280,
+ "chars": [
+  {
+   "name": "Abra",
+   "realm": "",
+   "class": "MAGE",
+   "entries": [
+    {
+     "prof": "Alchemie",
+     "label": "Arkanitbarren / Legionitbarren",
+     "readyAt": 1796585210
+    },
+    {
+     "prof": "Schneiderei",
+     "label": "Mondstoff",
+     "readyAt": 1796594165
+    }
+   ]
+  },
+  {
+   "name": "Recep",
+   "realm": "",
+   "class": "DRUID",
+   "entries": [
+    {
+     "prof": "Alchemie",
+     "label": "Arkanitbarren / Legionitbarren",
+     "readyAt": 1796584869
+    },
+    {
+     "prof": "Lederverarbeitung",
+     "label": "Raffiniertes Tiefsteinsalz",
+     "readyAt": 1796759526
+    }
+   ]
+  }
+ ]
+}
