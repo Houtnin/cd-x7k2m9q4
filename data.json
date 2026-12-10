@@ -1,6 +1,23 @@
 {
- "updated": 1796931332,
+ "updated": 1796931388,
  "chars": [
+  {
+   "name": "Abra",
+   "realm": "",
+   "class": "MAGE",
+   "entries": [
+    {
+     "prof": "Alchemie",
+     "label": "Arkanitbarren / Legionitbarren",
+     "readyAt": 1801227881
+    },
+    {
+     "prof": "Schneiderei",
+     "label": "Mondstoff",
+     "readyAt": 1801232670
+    }
+   ]
+  },
   {
    "name": "Recep",
    "realm": "",
